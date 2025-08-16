@@ -1,4 +1,3 @@
-// FILE: src/tools/common.ts
 import { z } from 'zod';
 export const ImageInput = z.object({
     namespace: z.string().min(1).describe('Docker Hub namespace/org (e.g., library)'),

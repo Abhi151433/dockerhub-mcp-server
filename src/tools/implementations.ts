@@ -1,4 +1,3 @@
-// FILE: src/tools/implementations.ts
 import { DockerHubClient } from '../dockerhub/client.js';
 import type { LayerInfo } from '../types.js';
 
@@ -84,18 +83,10 @@ export const estimatePullSize = async (namespace: string, name: string, referenc
   return { reference, layersCount: layers.length, compressedBytes: sizeTotal };
 };
 
-/**
- * Bonus Tool 1:
- * Get image build history from Docker Hub/Registry.
- */
 export const getImageHistory = async (namespace: string, name: string, reference: string) => {
   return client.getImageHistory(namespace, name, reference);
 };
 
-/**
- * Bonus Tool 2:
- * Track if base image has a newer tag available.
- */
 export const trackBaseUpdates = async (namespace: string, name: string, reference: string) => {
   // Step 1: Get the Dockerfile for the current image
   const dockerfile = await client.getDockerfile(namespace, name, reference);

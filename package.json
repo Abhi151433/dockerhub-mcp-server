@@ -10,6 +10,7 @@
     "build": "tsc -p tsconfig.json",
     "dev": "tsx src/index.ts",
     "start": "node dist/index.js",
+    "test:tools": "npx tsx src/testRunner.ts direct",
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "eslint .",
@@ -20,11 +21,12 @@
     "@modelcontextprotocol/sdk": "^1.17.3",
     "axios": "^1.7.4",
     "bottleneck": "^2.19.5",
-    "dotenv": "^16.4.5",
+    "dotenv": "^16.6.1",
     "express": "^4.19.2",
     "express-ws": "^5.0.2",
     "keytar": "^7.9.0",
     "lru-cache": "^10.4.3",
+    "openai": "^5.12.2",
     "winston": "^3.13.0",
     "zod": "^3.23.8"
   },
@@ -38,8 +40,9 @@
     "husky": "^9.1.6",
     "lint-staged": "^15.2.9",
     "prettier": "^3.3.3",
+    "ts-node": "^10.9.2",
     "tsx": "^4.19.0",
-    "typescript": "^5.5.4",
+    "typescript": "^5.9.2",
     "vitest": "^2.0.5"
   }
 }

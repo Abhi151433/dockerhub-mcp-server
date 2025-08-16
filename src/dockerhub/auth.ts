@@ -1,10 +1,9 @@
-// FILE: src/dockerhub/auth.ts
 import axios from 'axios';
 import logger from '../logger.js';
 
 export interface HubAuth {
   token?: string;
-  basic?: string; // base64(username:password)
+  basic?: string; 
 }
 
 export class DockerHubAuth {

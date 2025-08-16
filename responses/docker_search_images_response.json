@@ -1,0 +1,25 @@
+{
+  "count": 10000,
+  "next": "https://hub.docker.com/v2/search/repositories/?page=2&page_size=2&query=nginx",
+  "previous": "",
+  "results": [
+    {
+      "repo_name": "nginx",
+      "short_description": "Official build of Nginx.",
+      "star_count": 20936,
+      "pull_count": 12439537226,
+      "repo_owner": "",
+      "is_automated": false,
+      "is_official": true
+    },
+    {
+      "repo_name": "nginx/nginx-ingress",
+      "short_description": "NGINX and  NGINX Plus Ingress Controllers for Kubernetes",
+      "star_count": 108,
+      "pull_count": 1082652783,
+      "repo_owner": "",
+      "is_automated": false,
+      "is_official": false
+    }
+  ]
+}

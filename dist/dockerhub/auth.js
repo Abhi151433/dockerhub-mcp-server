@@ -1,4 +1,3 @@
-// FILE: src/dockerhub/auth.ts
 import axios from 'axios';
 import logger from '../logger.js';
 export class DockerHubAuth {

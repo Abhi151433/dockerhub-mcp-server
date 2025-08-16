@@ -1,0 +1,10 @@
+{
+  "baseImage": "library/nginx:latest",
+  "latestTags": [
+    "stable-alpine3.21-slim",
+    "stable-alpine-slim",
+    "mainline-alpine3.22-slim",
+    "mainline-alpine-slim",
+    "alpine3.22-slim"
+  ]
+}

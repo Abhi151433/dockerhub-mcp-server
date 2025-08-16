@@ -1,0 +1,276 @@
+{
+  "data": {
+    "manifests": [
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "amd64",
+          "org.opencontainers.image.base.digest": "sha256:cea2634840f5a87503d8210e4df97b9f23a2acd67ff860a76c133d963032f866",
+          "org.opencontainers.image.base.name": "debian:bookworm-slim",
+          "org.opencontainers.image.created": "2025-08-13T18:51:39Z",
+          "org.opencontainers.image.revision": "5a4ad48c733b365d69a4d1c9946a9d8480469c7f",
+          "org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#5a4ad48c733b365d69a4d1c9946a9d8480469c7f:mainline/debian",
+          "org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+          "org.opencontainers.image.version": "1.29.1"
+        },
+        "digest": "sha256:f15190cd0aed34df2541e6a569d349858dd83fe2a519d7c0ec023133b6d3c4f7",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "amd64",
+          "os": "linux"
+        },
+        "size": 2292
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "amd64",
+          "vnd.docker.reference.digest": "sha256:f15190cd0aed34df2541e6a569d349858dd83fe2a519d7c0ec023133b6d3c4f7",
+          "vnd.docker.reference.type": "attestation-manifest"
+        },
+        "digest": "sha256:6e7eabdfea0c27be30efe2485dfd51fc446885aa34448ba77f9e7416b7576196",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "unknown",
+          "os": "unknown"
+        },
+        "size": 841
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "arm32v5",
+          "org.opencontainers.image.base.digest": "sha256:563caac3833d50986e2ef4f2cf9d7f4ed14daf50a8c1fd709fdadea6ace8e656",
+          "org.opencontainers.image.base.name": "debian:bookworm-slim",
+          "org.opencontainers.image.created": "2025-08-13T22:49:30Z",
+          "org.opencontainers.image.revision": "5a4ad48c733b365d69a4d1c9946a9d8480469c7f",
+          "org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#5a4ad48c733b365d69a4d1c9946a9d8480469c7f:mainline/debian",
+          "org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+          "org.opencontainers.image.version": "1.29.1"
+        },
+        "digest": "sha256:e23adea2757e3a0d0d2ea3de8740f831f484a6e74de89b18a34e419cf5912702",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "arm",
+          "os": "linux",
+          "variant": "v5"
+        },
+        "size": 2294
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "arm32v5",
+          "vnd.docker.reference.digest": "sha256:e23adea2757e3a0d0d2ea3de8740f831f484a6e74de89b18a34e419cf5912702",
+          "vnd.docker.reference.type": "attestation-manifest"
+        },
+        "digest": "sha256:2b267c5cf149b216c7525a356dd701ee7e25d3a505a54041c6043d5f9df2f056",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "unknown",
+          "os": "unknown"
+        },
+        "size": 841
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "arm32v7",
+          "org.opencontainers.image.base.digest": "sha256:b37654e817191a78f1c1273cea4e04c2a69f67f3614a4d1158fd2e0dc136ef89",
+          "org.opencontainers.image.base.name": "debian:bookworm-slim",
+          "org.opencontainers.image.created": "2025-08-14T03:25:48Z",
+          "org.opencontainers.image.revision": "5a4ad48c733b365d69a4d1c9946a9d8480469c7f",
+          "org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#5a4ad48c733b365d69a4d1c9946a9d8480469c7f:mainline/debian",
+          "org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+          "org.opencontainers.image.version": "1.29.1"
+        },
+        "digest": "sha256:111cfb3a8447bf816825ddffec2c770628cdaacdf5b3d2cc33defd9841f48a5c",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "arm",
+          "os": "linux",
+          "variant": "v7"
+        },
+        "size": 2294
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "arm32v7",
+          "vnd.docker.reference.digest": "sha256:111cfb3a8447bf816825ddffec2c770628cdaacdf5b3d2cc33defd9841f48a5c",
+          "vnd.docker.reference.type": "attestation-manifest"
+        },
+        "digest": "sha256:2312ab48f0681a0886fca6c0c8f1fc3fc1585019589c800887a2d344bd6778e5",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "unknown",
+          "os": "unknown"
+        },
+        "size": 841
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "arm64v8",
+          "org.opencontainers.image.base.digest": "sha256:f6af819c6ac3902cbd1df3c4a00208abf8bfbbdf65fd25bbb330d2f8ad961d29",
+          "org.opencontainers.image.base.name": "debian:bookworm-slim",
+          "org.opencontainers.image.created": "2025-08-13T20:41:24Z",
+          "org.opencontainers.image.revision": "5a4ad48c733b365d69a4d1c9946a9d8480469c7f",
+          "org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#5a4ad48c733b365d69a4d1c9946a9d8480469c7f:mainline/debian",
+          "org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+          "org.opencontainers.image.version": "1.29.1"
+        },
+        "digest": "sha256:1e297dbd6dd3441f54fbeeef6be4688f257a85580b21940d18c2c11f9ce6a708",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "arm64",
+          "os": "linux",
+          "variant": "v8"
+        },
+        "size": 2294
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "arm64v8",
+          "vnd.docker.reference.digest": "sha256:1e297dbd6dd3441f54fbeeef6be4688f257a85580b21940d18c2c11f9ce6a708",
+          "vnd.docker.reference.type": "attestation-manifest"
+        },
+        "digest": "sha256:d21d3050c16effa841843c0134c8746c00c457ea4a616eea0bad9f9cf9c54345",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "unknown",
+          "os": "unknown"
+        },
+        "size": 841
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "i386",
+          "org.opencontainers.image.base.digest": "sha256:96908a534dc16d8fc893c4bb6f99a5b34d95558f6481b525ca4214819076c9bf",
+          "org.opencontainers.image.base.name": "debian:bookworm-slim",
+          "org.opencontainers.image.created": "2025-08-13T18:51:42Z",
+          "org.opencontainers.image.revision": "5a4ad48c733b365d69a4d1c9946a9d8480469c7f",
+          "org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#5a4ad48c733b365d69a4d1c9946a9d8480469c7f:mainline/debian",
+          "org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+          "org.opencontainers.image.version": "1.29.1"
+        },
+        "digest": "sha256:70eae922314c97ececbd5aabd69dffd9da21eafd2a207720cc176fd44a532d8c",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "386",
+          "os": "linux"
+        },
+        "size": 2291
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "i386",
+          "vnd.docker.reference.digest": "sha256:70eae922314c97ececbd5aabd69dffd9da21eafd2a207720cc176fd44a532d8c",
+          "vnd.docker.reference.type": "attestation-manifest"
+        },
+        "digest": "sha256:c67466ce082014cc21fe9c400518fc7592b0b2f897c93e342bc9369b92d2c42c",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "unknown",
+          "os": "unknown"
+        },
+        "size": 841
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "mips64le",
+          "org.opencontainers.image.base.digest": "sha256:47d615418a65786ca37625e2f8e732c8cbb2cc6070e52ead9350fef759650273",
+          "org.opencontainers.image.base.name": "debian:bookworm-slim",
+          "org.opencontainers.image.created": "2025-08-13T18:54:23Z",
+          "org.opencontainers.image.revision": "5a4ad48c733b365d69a4d1c9946a9d8480469c7f",
+          "org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#5a4ad48c733b365d69a4d1c9946a9d8480469c7f:mainline/debian",
+          "org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+          "org.opencontainers.image.version": "1.29.1"
+        },
+        "digest": "sha256:10f5fdfda17719036d1c2e2e1e8408d0e0b1cbf0a878cf33b7caaf3bd6ca1833",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "mips64le",
+          "os": "linux"
+        },
+        "size": 2295
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "mips64le",
+          "vnd.docker.reference.digest": "sha256:10f5fdfda17719036d1c2e2e1e8408d0e0b1cbf0a878cf33b7caaf3bd6ca1833",
+          "vnd.docker.reference.type": "attestation-manifest"
+        },
+        "digest": "sha256:bd8f6bd25e1931f5d08eb22ba19bcaddf0332373872101ef8bc278ef28b88885",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "unknown",
+          "os": "unknown"
+        },
+        "size": 567
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "ppc64le",
+          "org.opencontainers.image.base.digest": "sha256:6f1c835daf59ab3a8e92a0857a3642818cc94e68e770b39be2f7bf56d5d7bdec",
+          "org.opencontainers.image.base.name": "debian:bookworm-slim",
+          "org.opencontainers.image.created": "2025-08-13T20:51:02Z",
+          "org.opencontainers.image.revision": "5a4ad48c733b365d69a4d1c9946a9d8480469c7f",
+          "org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#5a4ad48c733b365d69a4d1c9946a9d8480469c7f:mainline/debian",
+          "org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+          "org.opencontainers.image.version": "1.29.1"
+        },
+        "digest": "sha256:257b4eb7da8a45b4bc0c66a093f660ebbfef0b7da3639a4344a97c4dc33dd278",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "ppc64le",
+          "os": "linux"
+        },
+        "size": 2294
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "ppc64le",
+          "vnd.docker.reference.digest": "sha256:257b4eb7da8a45b4bc0c66a093f660ebbfef0b7da3639a4344a97c4dc33dd278",
+          "vnd.docker.reference.type": "attestation-manifest"
+        },
+        "digest": "sha256:b45d4cd02815d14f0a66304a109fb7e0e405abd0d38312084fbd57d0f8164e3b",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "unknown",
+          "os": "unknown"
+        },
+        "size": 841
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "s390x",
+          "org.opencontainers.image.base.digest": "sha256:8f746dcf1f31397442ca9145b6f5ce2ec631268f822ec8ba7acca2064b1eef7d",
+          "org.opencontainers.image.base.name": "debian:bookworm-slim",
+          "org.opencontainers.image.created": "2025-08-14T02:58:08Z",
+          "org.opencontainers.image.revision": "5a4ad48c733b365d69a4d1c9946a9d8480469c7f",
+          "org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#5a4ad48c733b365d69a4d1c9946a9d8480469c7f:mainline/debian",
+          "org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+          "org.opencontainers.image.version": "1.29.1"
+        },
+        "digest": "sha256:51922f9f12575197643144c55301b9e81f9be647a385d9b1484f851b6a83661c",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "s390x",
+          "os": "linux"
+        },
+        "size": 2292
+      },
+      {
+        "annotations": {
+          "com.docker.official-images.bashbrew.arch": "s390x",
+          "vnd.docker.reference.digest": "sha256:51922f9f12575197643144c55301b9e81f9be647a385d9b1484f851b6a83661c",
+          "vnd.docker.reference.type": "attestation-manifest"
+        },
+        "digest": "sha256:c08c323e35a73bb08b1d5516f5fb7f1947e99447510efc79a56397c565d9c149",
+        "mediaType": "application/vnd.oci.image.manifest.v1+json",
+        "platform": {
+          "architecture": "unknown",
+          "os": "unknown"
+        },
+        "size": 841
+      }
+    ],
+    "mediaType": "application/vnd.oci.image.index.v1+json",
+    "schemaVersion": 2
+  },
+  "mediaType": "application/vnd.oci.image.index.v1+json"
+}

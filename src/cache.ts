@@ -1,4 +1,3 @@
-// FILE: src/cache.ts
 import {LRUCache} from 'lru-cache';
 
 const ttlSeconds = Number(process.env.CACHE_TTL_SECONDS || 900);

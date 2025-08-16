@@ -1,4 +1,3 @@
-// FILE: src/types.ts
 export interface ImageRef {
   namespace: string;
   name: string;

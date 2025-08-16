@@ -1,4 +1,3 @@
-// FILE: src/dockerhub/client.ts
 import axios from 'axios';
 import cache from '../cache.js';
 import limiter from '../rateLimiter.js';
@@ -21,10 +20,20 @@ export class DockerHubClient {
         const key = `search:${query}:${pageSize}:${page}`;
         if (cache.has(key))
             return cache.get(key);
-        const url = `/v2/repositories/search/?query=${encodeURIComponent(query)}&page_size=${pageSize}&page=${page}`;
-        const res = await limiter.schedule(() => this.http.get(url));
-        cache.set(key, res.data);
-        return res.data;
+        const url = `/v2/search/repositories/?query=${encodeURIComponent(query)}&page_size=${pageSize}&page=${page}`;
+        try {
+            // Get JWT token (or undefined if unauthenticated)
+            const authToken = await this.auth.getHubJWT();
+            const res = await limiter.schedule(() => this.http.get(url, {
+                headers: authToken ? { Authorization: `Bearer ${authToken}` } : undefined,
+            }));
+            cache.set(key, res.data);
+            return res.data;
+        }
+        catch (err) {
+            logger.error('Docker Hub search error:', err.response?.data || err.message);
+            return { count: 0, next: null, previous: null, results: [] };
+        }
     }
     async getRepo(namespace, name) {
         const key = `repo:${namespace}/${name}`;

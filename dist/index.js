@@ -97,7 +97,6 @@ const tools = {
             return impl.getImageHistory(namespace, name, reference);
         },
     },
-    // ✅ New bonus tool 2
     docker_track_base_updates: {
         schema: ImageTagInput,
         handler: async (params) => {
@@ -107,7 +106,6 @@ const tools = {
     },
 };
 const server = new Server({ name: 'dockerhub-mcp', version: '1.0.0' }, { capabilities: { tools: {} } });
-// Correct handler binding with schema
 server.setRequestHandler(ToolCallRequestSchema, async (request) => {
     const toolName = request.params?.name;
     const tool = tools[toolName];

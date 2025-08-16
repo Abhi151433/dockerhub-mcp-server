@@ -1,0 +1,15 @@
+{
+  "a": {
+    "ref": "library/nginx:latest",
+    "sizeTotal": 0,
+    "layers": 0
+  },
+  "b": {
+    "ref": "library/nginx:stable",
+    "sizeTotal": 0,
+    "layers": 0
+  },
+  "onlyA": [],
+  "onlyB": [],
+  "common": []
+}

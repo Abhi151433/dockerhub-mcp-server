@@ -1,4 +1,3 @@
-// FILE: src/rateLimiter.ts
 import Bottleneck from 'bottleneck';
 const rps = Number(process.env.RATE_LIMIT_RPS || 8);
 export const limiter = new Bottleneck({

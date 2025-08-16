@@ -59,33 +59,54 @@ We implemented **all required tools** + **all bonus tools** ✅.
 
 ## 📂 Project Structure
 ```
-pixis-assignment/
-│
-├── src/
-│   ├── index.ts                  # Main MCP server entry point, tool registration
-│   │
-│   ├── logger.ts                 # Winston logger configuration for structured logs
-│   ├── cache.ts                  # LRU cache configuration for storing API results
-│   ├── rateLimiter.ts            # Bottleneck rate limiter to control API calls
-│   ├── types.ts                  # Shared TypeScript interfaces (e.g., LayerInfo)
-│   │
-│   ├── dockerhub/
-│   │   ├── client.ts              # Docker Hub + OCI registry HTTP client
-│   │   ├── auth.ts                # Handles Docker Hub authentication / token fetching
-│   │
-│   ├── tools/
-│   │   ├── common.ts              # Zod schemas for request validation
-│   │   └── implementations.ts     # Logic for each tool (core + bonus)
-│   │
-│   └── utils/
-│       └── helpers.ts             # Optional helpers (string parsing, size formatting, etc.)
-│
-├── package.json
-├── tsconfig.json
-├── .env.example                   # Sample environment variables
-├── .gitignore
-├── README.md                      # Detailed developer guide + tool examples
-└── node_modules/
+├── dist
+│   ├── cache.js                     # Compiled JS for caching utilities
+│   ├── dockerhub
+│   │   ├── auth.js                  # Compiled JS for Docker Hub authentication
+│   │   └── client.js                # Compiled JS for Docker Hub API client
+│   ├── index.js                      # Compiled JS entry point for MCP server
+│   ├── logger.js                     # Compiled JS logger utilities
+│   ├── rateLimiter.js                # Compiled JS rate limiter logic
+│   ├── tools
+│   │   ├── common.js                 # Compiled JS for Zod schemas (SearchInput, ImageInput, etc.)
+│   │   └── implementations.js       # Compiled JS tool implementations (searchImages, getImageDetails, etc.)
+│   └── types.js                      # Compiled JS type definitions
+├── docker-compose.yml                # Docker Compose configuration for local environment
+├── Dockerfile                        # Dockerfile to build the MCP server image
+├── package-lock.json                  # NPM lock file
+├── package.json                       # NPM project configuration and dependencies
+├── README.md                          # Project documentation
+├── responses                          # Folder to store output of each tool
+│   ├── docker_analyze_layers_response.json
+│   ├── docker_compare_images_response.json
+│   ├── docker_estimate_pull_size_response.json
+│   ├── docker_get_dockerfile_response.json
+│   ├── docker_get_image_details_response.json
+│   ├── docker_get_image_history_response.json
+│   ├── docker_get_manifest_response.json
+│   ├── docker_get_stats_response.json
+│   ├── docker_get_vulnerabilities_response.json
+│   ├── docker_list_tags_response.json
+│   ├── docker_search_images_response.json
+│   └── docker_track_base_updates_response.json
+├── src
+│   ├── cache.ts                       # TypeScript code for caching utilities
+│   ├── dockerhub
+│   │   ├── auth.ts                     # TypeScript code for Docker Hub authentication
+│   │   └── client.ts                   # TypeScript Docker Hub API client
+│   ├── index.ts                        # MCP server entry point with tool request handlers
+│   ├── logger.ts                        # Logger setup for development and production
+│   ├── rateLimiter.ts                   # Rate limiter logic
+│   ├── testRunner.ts                    # Test runner for tools; can call each tool and store results
+│   ├── tools
+│   │   ├── common.ts                    # Zod schemas for input validation
+│   │   └── implementations.ts          # Tool implementations (functions that interact with DockerHub)
+│   └── types.ts                         # Type definitions (interfaces, types)
+├── tests
+│   └── client.spec.ts                   # Unit tests for DockerHub client or other tools
+└── tsconfig.json                        # TypeScript configuration
+
+
 
 ```
 
@@ -132,6 +153,19 @@ pixis-assignment/
 
 ### **8. logger.ts**
 - Uses **Winston** for structured logs.
+
+### **9. testRunner.ts**
+- Test runner for all tools.
+- Can run tools directly and save responses to responses/ folder.
+
+
+## 🧪 Testing & Saving Responses
+
+1. Run all tools and automatically save responses:
+```bash
+# Run test runner (default saves to responses/)
+npm run test:tools
+```
 
 ---
 
@@ -218,7 +252,7 @@ This project integrates with **Model Context Protocol (MCP)** to enable AI-power
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/dockerhub-mcp-server.git
+git clone https://github.com/Abhi151433/dockerhub-mcp-server.git
 cd dockerhub-mcp-server
 
 # Install dependencies
@@ -226,6 +260,14 @@ npm install
 
 # Copy & edit environment variables
 cp .env.example .env
+# Fill in Docker Hub credentials if needed
+
+# Run MCP server directly
+npm run start
+
+# Or run test runner to save tool responses
+npm run test:tools
+
 ```
 
 ## 📚 References

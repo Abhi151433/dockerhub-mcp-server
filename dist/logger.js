@@ -1,4 +1,3 @@
-// FILE: src/logger.ts
 import winston from 'winston';
 const level = process.env.LOG_LEVEL || 'info';
 export const logger = winston.createLogger({
